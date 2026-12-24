@@ -56,7 +56,7 @@ Need extra coins or reputation stars? Take a break and play two built-in minigam
 
 ## 👨‍💻 𝐂𝐫𝐞𝐝𝐢𝐭𝐬
 
-* **Created & Developed by:** **Aiden** ([@magnonimusgoose1](https://github.com))
+* **Created & Developed by:** **Aiden** and ([@magnonimusgoose1](https://github.com))
 * **Game Design, 3D World & Programming:** Aiden
 
 ---
