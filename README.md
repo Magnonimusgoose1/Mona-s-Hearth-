@@ -3,7 +3,7 @@
 # 🥐 ✨ 𝐌𝐨𝐧𝐚'𝐬 𝐇𝐞𝐚𝐫𝐭𝐡 ✨ 🥐
 ### *A Cozy First-Person 3D Bakery & Exploration Adventure*
 
-[![Play Now](https://magnonimusgoose1.github.io/Mona-s-Hearth-/)
+[Play Now](https://magnonimusgoose1.github.io/Mona-s-Hearth-/)
 
 **Step inside Grandma Rose's bakery, bake pastries by hand, and ride across Willow Lane.**
 
