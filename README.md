@@ -3,7 +3,7 @@
 # 🥐 ✨ 𝐌𝐨𝐧𝐚'𝐬 𝐇𝐞𝐚𝐫𝐭𝐡 ✨ 🥐
 ### *A Cozy First-Person 3D Bakery & Exploration Adventure*
 
-[![Play Now](https://shields.io🎮_PLAY_LIVE_IN_BROWSER-FF8C42?style=for-the-badge&logoColor=white)](https://github.io)
+[![Play Now][(https://shields.io🎮_PLAY_LIVE_IN_BROWSER-FF8C42?style=for-the-badge&logoColor=white)](https://magnonimusgoose1.github.io/Mona-s-Hearth-/)](https://github.io)
 
 **Step inside Grandma Rose's bakery, bake pastries by hand, and ride across Willow Lane.**
 
@@ -17,7 +17,7 @@
 
 Welcome to **Mona's Hearth**, a relaxing, hands-on 3D bakery simulator set in the charming town of **Willow Lane**. Take over Grandma Rose’s beloved bakery, gather fresh ingredients, craft warm pastries from scratch, and ring your bicycle bell as you deliver treats to your neighbors.
 
-👉 **[Click here to play Mona's Hearth right now!](https://github.io)** *(Playable in the browser itself, no downloads or installations required)*
+👉 **[Click here to play Mona's Hearth right now!]([https://github.io](https://magnonimusgoose1.github.io/Mona-s-Hearth-/))** *(Playable in the browser itself, no downloads or installations required)*
 
 ---
 
