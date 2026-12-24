@@ -3,7 +3,7 @@
 # 🥐 ✨ 𝐌𝐨𝐧𝐚'𝐬 𝐇𝐞𝐚𝐫𝐭𝐡 ✨ 🥐
 ### *A Cozy First-Person 3D Bakery & Exploration Adventure*
 
-[![Play Now][(https://shields.io🎮_PLAY_LIVE_IN_BROWSER-FF8C42?style=for-the-badge&logoColor=white)](https://magnonimusgoose1.github.io/Mona-s-Hearth-/)](https://github.io)
+[![Play Now](https://magnonimusgoose1.github.io/Mona-s-Hearth-/)
 
 **Step inside Grandma Rose's bakery, bake pastries by hand, and ride across Willow Lane.**
 
@@ -65,6 +65,6 @@ Need extra coins or reputation stars? Take a break and play two built-in minigam
 
 🥐 *Baked with love by **Aiden*** 🥐
 
-**[🎮 Play Mona's Hearth Live →](https://github.io)**
+**[🎮 Play Mona's Hearth Live →](https://magnonimusgoose1.github.io/Mona-s-Hearth-/)**
 
 </div>
