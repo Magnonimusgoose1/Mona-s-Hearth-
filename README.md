@@ -17,7 +17,7 @@
 
 Welcome to **Mona's Hearth**, a relaxing, hands-on 3D bakery simulator set in the charming town of **Willow Lane**. Take over Grandma Rose’s beloved bakery, gather fresh ingredients, craft warm pastries from scratch, and ring your bicycle bell as you deliver treats to your neighbors.
 
-👉 **[Click here to play Mona's Hearth right now!](https://github.io)** *(No downloads or installations required)*
+👉 **[Click here to play Mona's Hearth right now!](https://github.io)** *(Playable in the browser itself, no downloads or installations required)*
 
 ---
 
