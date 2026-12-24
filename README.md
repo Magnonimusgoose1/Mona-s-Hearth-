@@ -7,7 +7,7 @@
 
 **Step inside Grandma Rose's bakery, bake pastries by hand, and ride across Willow Lane.**
 
-[🕹️ Play the Game](https://github.io) • [✨ Features](#-features) • [🎮 Controls](#-controls) • [🥧 Minigames](#-bakery-minigames) • [👨‍💻 Credits](#-credits)
+[🕹️ Play the Game](https://magnonimusgoose1.github.io/Mona-s-Hearth-/) • [✨ Features](#-𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬) • [🎮 Controls](#-𝐂𝐨𝐧𝐭𝐫𝐨𝐥𝐬) • [🥧 Minigames](#-𝐁𝐚𝐤𝐞𝐫𝐲-𝐌𝐢𝐧𝐢𝐠𝐚𝐦𝐞𝐬) • [👨‍💻 Credits](#-𝐂𝐫𝐞𝐝𝐢𝐭𝐬)
 
 </div>
 
